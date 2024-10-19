@@ -1,0 +1,1 @@
+At the [Manchester Home Show](https://www.homeshow.store/), we offer stylish, high-quality furnishings perfect for any home. Meet our experts and find the pieces that will transform your space.
